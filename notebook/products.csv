@@ -1,0 +1,11 @@
+product_id,name,category,price,supplier_id
+101,Phone,Electronics,20000,1
+102,Laptop,Electronics,50000,2
+103,Tablet,Electronics,15000,3
+104,Headphones,Electronics,2000,1
+105,Keyboard,Electronics,1500,2
+106,Mouse,Electronics,800,3
+107,Monitor,Electronics,12000,1
+108,Charger,Electronics,500,2
+109,Camera,Electronics,30000,3
+110,Smartwatch,Electronics,8000,1

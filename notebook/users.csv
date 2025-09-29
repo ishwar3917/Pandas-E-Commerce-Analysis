@@ -1,0 +1,11 @@
+user_id,name,email,signup_date,city
+1,User1,user1@example.com,2024-01-31,Delhi
+2,User2,user2@example.com,2024-02-29,Mumbai
+3,User3,user3@example.com,2024-03-31,Pune
+4,User4,user4@example.com,2024-04-30,Chennai
+5,User5,user5@example.com,2024-05-31,Bangalore
+6,User6,user6@example.com,2024-06-30,Hyderabad
+7,User7,user7@example.com,2024-07-31,Delhi
+8,User8,user8@example.com,2024-08-31,Pune
+9,User9,user9@example.com,2024-09-30,Mumbai
+10,User10,user10@example.com,2024-10-31,Chennai
